@@ -9,7 +9,7 @@ const timestamps = {
     .$onUpdate(() => new Date())
     .notNull(),
 };
-
+//adadsS
 export const departments = pgTable("departments", {
   id: integer("id").primaryKey().generatedAlwaysAsIdentity(),
 
